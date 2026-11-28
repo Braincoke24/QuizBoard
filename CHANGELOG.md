@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+-
+
+## [1.7.5] - 2026-11-28
+
 ### Added
 
 - extend lifetime of shared workers in supported browsers to prevent loss of progress on site reload
@@ -137,7 +141,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release
 
-[unreleased]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.4...HEAD
+[unreleased]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.5...HEAD
+[1.7.4]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.4...v1.7.5
 [1.7.4]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.3...v1.7.4
 [1.7.3]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.2...v1.7.3
 [1.7.2]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.1...v1.7.2
