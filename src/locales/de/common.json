@@ -120,5 +120,8 @@
     },
     "scoreboard": {
         "results": "Ergebnisse"
+    },
+    "footer": {
+        "git_repo": "QuizBoard auf GitHub öffnen (neuer Tab)"
     }
 }

@@ -120,5 +120,8 @@
     },
     "scoreboard": {
         "results": "結果"
+    },
+    "footer": {
+        "git_repo": "GitHubでQuizBoardを開く（新しいタブ）"
     }
 }

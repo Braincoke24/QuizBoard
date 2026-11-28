@@ -5,6 +5,7 @@
     import AppTopBar from "../ui/shell/AppTopBar.svelte"
     import AppContent from "../ui/shell/AppContent.svelte"
     import AppOverlay from "../ui/shell/AppOverlay.svelte"
+    import AppFooter from "../ui/shell/AppFooter.svelte"
 
     import type { AppAction } from "./AppAction.js"
     import type { AppSnapshot } from "./AppSnapshot.js"
@@ -149,4 +150,5 @@
             applyRole={applyRole}
         />
     </div>
+    <AppFooter />
 {/if}

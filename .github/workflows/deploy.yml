@@ -24,6 +24,8 @@ jobs:
 
             - name: Build with Vite
               run: npm run build
+              env:
+                  VITE_WEBSITE_URL: ${{ secrets.PUBLIC_WEBSITE_URL }}
 
             - name: Generate redirect impressum
               run: |

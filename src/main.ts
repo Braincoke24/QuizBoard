@@ -1,5 +1,5 @@
 // src/main.ts
-import "./lib/i18n"
+import "./lib/i18n.js"
 import { mount } from "svelte"
 import { SharedWorkerAppPort } from "./app/ports/SharedWorkerAppPort.js"
 import { ThemeController } from "./ui/shared/ThemeController.js"

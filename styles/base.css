@@ -23,32 +23,16 @@ body {
     margin: 0;
 }
 
-footer {
-    background-color: var(--color-primary-1);
-    height: 5vh;
-    border-top: 1px solid var(--color-primary-6);
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: end;
-    padding: 0.5vh 1vw;
-}
-
-footer a {
-    color: var(--color-primary-11);
-    text-decoration: none;
-}
-
 #app {
     background-color: var(--color-primary-1);
     width: 100vw;
-    height: 95vh;
+    height: 100vh;
     display: grid;
-    grid-template-rows: 7vh 88vh;
+    grid-template-rows: 7vh 88vh 5vh;
     grid-template-columns: 100vw;
 }
 
-/* --- Layout -------------------------------------------------- */
+/* Layout */
 
 .app-content-root {
     grid-row: 2;
@@ -83,4 +67,71 @@ footer a {
     display: grid;
     grid-template-columns: 18vw 58vw 18vw;
     gap: 1vw;
+}
+
+/* Footer */
+
+footer {
+    grid-row: 3;
+    grid-column: 1;
+
+    background-color: var(--color-primary-1);
+    height: 5vh;
+    border-top: 1px solid var(--color-primary-6);
+
+    display: grid;
+    grid-template-columns: 10vw auto 10vw;
+    gap: 5vw;
+
+    padding: 0.5vh 1vw;
+}
+
+footer svg {
+    height: 2vh;
+    width: auto;
+}
+
+footer a {
+    background: none;
+    border: none;
+    color: var(--color-primary-11);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+footer .git-repo {
+    grid-row: 1;
+    grid-column: 1;
+
+    justify-content: start;
+}
+
+footer .footer-url {
+    grid-row: 1;
+    grid-column: 2;
+
+    justify-self: center;
+    align-self: center;
+
+    font-size: 1.1rem;
+    letter-spacing: 0.03em;
+
+    justify-content: center;
+
+    white-space: nowrap;
+}
+
+footer .footer-impressum {
+    grid-row: 1;
+    grid-column: 3;
+
+    justify-content: end;
+}
+
+footer a:hover,
+footer a:focus-visible {
+    text-decoration: underline;
 }

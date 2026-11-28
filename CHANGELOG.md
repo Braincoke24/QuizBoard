@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+-
+
+## [1.7.4] - 2026-11-28
+
+### Added
+
+- reference to git-repo in footer
+- website url in footer
+
 ### Fixed
 
 - players with same score have different ranks in the scoreboard
@@ -126,7 +135,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release
 
-[unreleased]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.3...HEAD
+[unreleased]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.4...HEAD
+[1.7.4]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.3...v1.7.4
 [1.7.3]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.2...v1.7.3
 [1.7.2]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.1...v1.7.2
 [1.7.1]: https://github.com/Braincoke24/QuizBoard/compare/v1.7.0...v1.7.1
