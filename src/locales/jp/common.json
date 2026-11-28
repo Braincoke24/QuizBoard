@@ -45,8 +45,7 @@
         "start": "開始"
     },
     "wait_for_setup": {
-        "waiting": "ゲームマスターがゲームを設定するのを待っています...",
-        "results": "結果"
+        "waiting": "ゲームマスターがゲームを設定するのを待っています..."
     },
     "player_panel": {
         "title": "プレイヤー",
@@ -114,10 +113,12 @@
         "press_key": "{name}のキーを押してください"
     },
     "game_ended": {
-        "start_new_game": "新しいゲームを開始",
-        "results": "結果"
+        "start_new_game": "新しいゲームを開始"
     },
     "warning_message": {
         "title": "エラー"
+    },
+    "scoreboard": {
+        "results": "結果"
     }
 }

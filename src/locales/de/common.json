@@ -45,8 +45,7 @@
         "start": "Start"
     },
     "wait_for_setup": {
-        "waiting": "Warten, bis der Spielleiter das Spiel vorbereitet ...",
-        "results": "Ergebnisse"
+        "waiting": "Warten, bis der Spielleiter das Spiel vorbereitet ..."
     },
     "player_panel": {
         "title": "Spieler",
@@ -114,10 +113,12 @@
         "press_key": "Drücke eine Taste für {name}"
     },
     "game_ended": {
-        "start_new_game": "Neues Spiel",
-        "results": "Ergebnisse"
+        "start_new_game": "Neues Spiel"
     },
     "warning_message": {
         "title": "Error"
+    },
+    "scoreboard": {
+        "results": "Ergebnisse"
     }
 }

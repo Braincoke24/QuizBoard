@@ -234,3 +234,7 @@ export interface PlayerUIState {
     isActive: boolean
     isLockedOut: boolean
 }
+
+export interface RankedPlayerUIState extends PlayerUIState {
+    rank: number
+}

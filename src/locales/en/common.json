@@ -45,8 +45,7 @@
         "start": "Start"
     },
     "wait_for_setup": {
-        "waiting": "Waiting for quizmaster to setup the game...",
-        "results": "Results"
+        "waiting": "Waiting for quizmaster to setup the game..."
     },
     "player_panel": {
         "title": "Players",
@@ -114,10 +113,12 @@
         "press_key": "Press a key for {name}"
     },
     "game_ended": {
-        "start_new_game": "Start new game",
-        "results": "Results"
+        "start_new_game": "Start new game"
     },
     "warning_message": {
         "title": "Error"
+    },
+    "scoreboard": {
+        "results": "Results"
     }
 }
