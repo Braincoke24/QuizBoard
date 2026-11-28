@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
--
+### Added
+
+- extend lifetime of shared workers in supported browsers to prevent loss of progress on site reload
 
 ## [1.7.4] - 2026-11-28
 

@@ -18,7 +18,7 @@ export class SharedWorkerAppPort implements AppPort {
     constructor() {
         this.worker = new SharedWorker(
             new URL("../../worker/AppSharedWorker.js", import.meta.url),
-            { type: "module" },
+            { type: "module", extendedLifetime: true },
         )
 
         this.worker.port.onmessage = (event: MessageEvent): void => {
